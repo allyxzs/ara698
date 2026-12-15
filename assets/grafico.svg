@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="284" viewBox="0 0 760 284">
+<rect width="760" height="284" fill="#dcebf0"/>
+<text x="24" y="36" font-family="Georgia,serif" font-size="21" fill="#17384a">ARA 698 · barcos retidos por peneira (demo)</text>
+<text x="24" y="58" font-family="monospace" font-size="12" fill="#4a6b7a">8 eventos · 13 entregas · 1 na dead-letter</text>
+<text x="24" y="94" font-family="monospace" font-size="14" fill="#17384a">alertas</text>
+<rect x="300" y="78" width="90" height="20" rx="9" fill="#31556e"/>
+<text x="398" y="94" font-family="monospace" font-size="13" fill="#17384a">2</text>
+<text x="24" y="140" font-family="monospace" font-size="14" fill="#17384a">auditoria</text>
+<rect x="300" y="124" width="360" height="20" rx="9" fill="#31556e"/>
+<text x="668" y="140" font-family="monospace" font-size="13" fill="#17384a">8</text>
+<text x="24" y="186" font-family="monospace" font-size="14" fill="#17384a">legado-quebrado</text>
+<rect x="300" y="170" width="0" height="20" rx="9" fill="#31556e"/>
+<text x="308" y="186" font-family="monospace" font-size="13" fill="#17384a">0</text>
+<text x="24" y="232" font-family="monospace" font-size="14" fill="#17384a">pedidos</text>
+<rect x="300" y="216" width="135" height="20" rx="9" fill="#31556e"/>
+<text x="443" y="232" font-family="monospace" font-size="13" fill="#17384a">3</text>
+</svg>
